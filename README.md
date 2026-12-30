@@ -57,7 +57,7 @@ GPS Coordinates
        ↓
 Road Context Extraction
        ↓
-Elevation \& Distance Calculation
+Elevation \\\\\\\& Distance Calculation
        ↓
 Road Gradient Calculation
        ↓
@@ -75,7 +75,7 @@ Segment Energy Calculation
        ↓
 Trip Energy Estimation
        ↓
-Visualization \& Analysis
+Visualization \\\\\\\& Analysis
 The road is divided into multiple segments. For each segment, road conditions and traffic information are collected and passed to the trained ML model.
 
 🛠️ Technologies Used
@@ -118,18 +118,18 @@ The model is suitable for this project because EV energy consumption depends on 
 The model uses the following features:
 
 Feature	Description
-speed\_kmph	Vehicle speed in km/h
-acceleration\_ms2	Vehicle acceleration in m/s²
-gradient\_percent	Road slope/gradient
-traffic\_density\_percent	Traffic congestion proxy
-temperature\_c	Ambient temperature
-distance\_km	Road segment distance
-vehicle\_mass\_kg	Vehicle mass
-road\_type	Type of road
+speed\\\\\\\_kmph	Vehicle speed in km/h
+acceleration\\\\\\\_ms2	Vehicle acceleration in m/s²
+gradient\\\\\\\_percent	Road slope/gradient
+traffic\\\\\\\_density\\\\\\\_percent	Traffic congestion proxy
+temperature\\\\\\\_c	Ambient temperature
+distance\\\\\\\_km	Road segment distance
+vehicle\\\\\\\_mass\\\\\\\_kg	Vehicle mass
+road\\\\\\\_type	Type of road
 
 Target variable:
 
-energy\_consumption\_kwh\_per\_km
+energy\\\\\\\_consumption\\\\\\\_kwh\\\\\\\_per\\\\\\\_km
 📈 Dataset Generation
 
 A simulated highway EV dataset was created for developing and testing the Machine Learning pipeline.
@@ -166,7 +166,7 @@ The processed data is then provided to the Gradient Boosting Regressor.
 
 The trained model is saved as:
 
-models/ev\_energy\_gbdt\_model.pkl
+models/ev\\\\\\\_energy\\\\\\\_gbdt\\\\\\\_model.pkl
 
 This saved model can be reused for making predictions without retraining every time.
 
@@ -350,65 +350,65 @@ Displays predicted energy consumption for each road segment.
 Shows how total predicted energy increases as the vehicle travels through successive road segments.
 
 📁 Project Structure
-EV\_Energy\_Prediction/
+EV\\\\\\\_Energy\\\\\\\_Prediction/
 │
 ├── data/
-│   └── ev\_highway\_dataset.csv
+│   └── ev\\\\\\\_highway\\\\\\\_dataset.csv
 │
 ├── models/
-│   └── ev\_energy\_gbdt\_model.pkl
+│   └── ev\\\\\\\_energy\\\\\\\_gbdt\\\\\\\_model.pkl
 │
 ├── results/
-│   ├── actual\_vs\_predicted.png
-│   ├── complete\_ev\_prediction.csv
-│   ├── cumulative\_energy.png
-│   ├── energy\_distribution.png
-│   ├── feature\_importance.png
-│   ├── gradient\_vs\_energy.png
-│   ├── multi\_segment\_predictions.csv
-│   ├── road\_energy\_predictions.csv
-│   └── segment\_energy.png
+│   ├── actual\\\\\\\_vs\\\\\\\_predicted.png
+│   ├── complete\\\\\\\_ev\\\\\\\_prediction.csv
+│   ├── cumulative\\\\\\\_energy.png
+│   ├── energy\\\\\\\_distribution.png
+│   ├── feature\\\\\\\_importance.png
+│   ├── gradient\\\\\\\_vs\\\\\\\_energy.png
+│   ├── multi\\\\\\\_segment\\\\\\\_predictions.csv
+│   ├── road\\\\\\\_energy\\\\\\\_predictions.csv
+│   └── segment\\\\\\\_energy.png
 │
 ├── src/
-│   ├── data\_checker.py
-│   ├── data\_generator.py
-│   ├── ev\_prediction\_system.py
-│   ├── map\_api.py
-│   ├── model\_analysis.py
-│   ├── model\_training.py
-│   ├── multi\_segment\_prediction.py
-│   ├── predict\_energy.py
-│   ├── real\_road\_prediction.py
-│   ├── road\_context.py
-│   ├── road\_energy\_prediction.py
-│   ├── traffic\_api.py
-│   ├── vehicle\_telemetry.py
-│   └── visualize\_route.py
+│   ├── data\\\\\\\_checker.py
+│   ├── data\\\\\\\_generator.py
+│   ├── ev\\\\\\\_prediction\\\\\\\_system.py
+│   ├── map\\\\\\\_api.py
+│   ├── model\\\\\\\_analysis.py
+│   ├── model\\\\\\\_training.py
+│   ├── multi\\\\\\\_segment\\\\\\\_prediction.py
+│   ├── predict\\\\\\\_energy.py
+│   ├── real\\\\\\\_road\\\\\\\_prediction.py
+│   ├── road\\\\\\\_context.py
+│   ├── road\\\\\\\_energy\\\\\\\_prediction.py
+│   ├── traffic\\\\\\\_api.py
+│   ├── vehicle\\\\\\\_telemetry.py
+│   └── visualize\\\\\\\_route.py
 │
 ├── .gitignore
 └── README.md
 🚀 How to Run the Project
 1. Clone the Repository
-git clone https://github.com/EswarSekuboyina1214/EV\_Energy\_Prediction.git
-cd EV\_Energy\_Prediction
+git clone https://github.com/EswarSekuboyina1214/EV\\\\\\\_Energy\\\\\\\_Prediction.git
+cd EV\\\\\\\_Energy\\\\\\\_Prediction
 2. Install Required Libraries
 pip install pandas numpy matplotlib seaborn scikit-learn requests joblib
 3. Generate Dataset
-python src/data\_generator.py
+python src/data\\\\\\\_generator.py
 4. Check Dataset
-python src/data\_checker.py
+python src/data\\\\\\\_checker.py
 5. Train the GBDT Model
-python src/model\_training.py
+python src/model\\\\\\\_training.py
 6. Analyze the Model
-python src/model\_analysis.py
+python src/model\\\\\\\_analysis.py
 7. Run Energy Prediction
-python src/predict\_energy.py
+python src/predict\\\\\\\_energy.py
 8. Run Real Road Prediction
-python src/real\_road\_prediction.py
+python src/real\\\\\\\_road\\\\\\\_prediction.py
 9. Run Multi-Segment Prediction
-python src/multi\_segment\_prediction.py
+python src/multi\\\\\\\_segment\\\\\\\_prediction.py
 10. Generate Visualizations
-python src/visualize\_route.py
+python src/visualize\\\\\\\_route.py
 🔐 API Configuration
 
 The traffic module requires a valid TomTom Traffic API key.
@@ -419,11 +419,11 @@ Configure it as an environment variable.
 
 For Windows PowerShell:
 
-$env:TOMTOM\_API\_KEY="YOUR\_API\_KEY"
+$env:TOMTOM\\\\\\\_API\\\\\\\_KEY="YOUR\\\\\\\_API\\\\\\\_KEY"
 
 Then run:
 
-python src/multi\_segment\_prediction.py
+python src/multi\\\\\\\_segment\\\\\\\_prediction.py
 
 Never commit or publish the actual API key.
 
@@ -515,7 +515,6 @@ Energy-aware transportation systems
 
 It demonstrates how road and traffic information can be combined with Machine Learning to estimate EV energy requirements.
 
-B.Tech – Electronics and Communication Engineering
 
 Project Domain
 
@@ -529,5 +528,7 @@ This project is developed for academic and educational purposes.
 
 EV Highway Energy Consumption Prediction Using Road and Traffic Context is a Machine Learning based system that estimates EV energy consumption by combining vehicle behavior, road gradient, GPS-based road information, and real-time traffic flow.
 
-The project demonstrates an end-to-end pipeline from data generation and model training to road and traffic integration, segment-wise energy prediction, and visualization."# EV\_energy\_prediction\_project" 
+The project demonstrates an end-to-end pipeline from data generation and model training to road and traffic integration, segment-wise energy prediction, and visualization."# EV\\\\\\\_energy\\\\\\\_prediction\\\\\\\_project" 
+
+
 
